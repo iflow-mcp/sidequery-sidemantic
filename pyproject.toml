@@ -1,5 +1,5 @@
 [project]
-name = "sidemantic"
+name = "iflow-mcp_sidequery-sidemantic"
 version = "0.5.11"
 description = "Universal semantic layer - import from Cube, dbt, LookML, Hex, and more"
 readme = "README.md"
@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.scripts]
-sidemantic = "sidemantic.cli:app"
+iflow-mcp_sidequery-sidemantic = "sidemantic.cli:app"
 
 [project.optional-dependencies]
 dev = [

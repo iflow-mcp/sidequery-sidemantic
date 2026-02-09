@@ -1,0 +1,399 @@
+[2026-02-09T11:47:23+00:00] [INFO] 开始处理项目: sidemantic
+[2026-02-09T11:47:25+00:00] [INFO] 项目语言: python
+[2026-02-09T11:47:54+00:00] [INFO] 包名: iflow-mcp_sidequery-sidemantic
+Using CPython 3.11.14 interpreter at: /usr/local/bin/python3
+Creating virtual environment at: .venv
+Resolved 226 packages in 4.51s
+warning: The package `sidemantic==0.5.11` does not have an extra named `lookml`
+warning: The package `sidemantic==0.5.11` does not have an extra named `metricflow`
+   Building iflow-mcp-sidequery-sidemantic @ file:///app/auto-mcp-upload/data/5692
+Downloading jedi (1.5MiB)
+Downloading pydantic-core (2.0MiB)
+Downloading setuptools (1.1MiB)
+Downloading numpy (16.2MiB)
+Downloading duckdb (20.1MiB)
+Downloading pandas (12.2MiB)
+Downloading ruff (12.8MiB)
+Downloading debugpy (3.0MiB)
+Downloading jupyterlab (11.8MiB)
+Downloading polars-runtime-32 (42.4MiB)
+Downloading babel (9.7MiB)
+Downloading marimo (32.8MiB)
+Downloading loro (3.0MiB)
+Downloading pygments (1.2MiB)
+ Downloaded setuptools
+ Downloaded jedi
+ Downloaded pygments
+ Downloaded pydantic-core
+      Built iflow-mcp-sidequery-sidemantic @ file:///app/auto-mcp-upload/data/5692
+ Downloaded debugpy
+ Downloaded loro
+ Downloaded babel
+ Downloaded jupyterlab
+ Downloaded ruff
+ Downloaded numpy
+ Downloaded duckdb
+ Downloaded pandas
+ Downloaded polars-runtime-32
+ Downloaded marimo
+Prepared 139 packages in 11.46s
+Installed 139 packages in 112ms
+ + annotated-types==0.7.0
+ + antlr4-python3-runtime==4.13.2
+ + anyio==4.11.0
+ + argon2-cffi==25.1.0
+ + argon2-cffi-bindings==25.1.0
+ + arrow==1.4.0
+ + asttokens==3.0.1
+ + async-lru==2.0.5
+ + attrs==25.4.0
+ + babel==2.17.0
+ + beautifulsoup4==4.14.3
+ + bleach==6.3.0
+ + cattrs==25.3.0
+ + certifi==2025.10.5
+ + cffi==1.17.1
+ + charset-normalizer==3.4.3
+ + click==8.3.0
+ + comm==0.2.3
+ + debugpy==1.8.19
+ + decorator==5.2.1
+ + defusedxml==0.7.1
+ + docutils==0.22.2
+ + duckdb==1.3.2
+ + executing==2.2.1
+ + fastjsonschema==2.21.2
+ + fqdn==1.5.1
+ + h11==0.16.0
+ + httpcore==1.0.9
+ + httpx==0.28.1
+ + httpx-sse==0.4.2
+ + idna==3.10
+ + iflow-mcp-sidequery-sidemantic==0.5.11 (from file:///app/auto-mcp-upload/data/5692)
+ + inflect==7.0.0
+ + iniconfig==2.1.0
+ + ipykernel==7.1.0
+ + ipython==9.9.0
+ + ipython-pygments-lexers==1.1.1
+ + isoduration==20.11.0
+ + itsdangerous==2.2.0
+ + jedi==0.19.2
+ + jinja2==3.1.6
+ + json5==0.13.0
+ + jsonpointer==3.0.0
+ + jsonschema==4.25.1
+ + jsonschema-specifications==2025.9.1
+ + jupyter-client==8.8.0
+ + jupyter-core==5.9.1
+ + jupyter-events==0.12.0
+ + jupyter-lsp==2.3.0
+ + jupyter-server==2.17.0
+ + jupyter-server-terminals==0.5.3
+ + jupyterlab==4.5.1
+ + jupyterlab-pygments==0.3.0
+ + jupyterlab-server==2.28.0
+ + lark==1.3.1
+ + lkml==1.3.7
+ + loro==1.8.1
+ + lsprotocol==2025.0.0
+ + marimo==0.16.5
+ + markdown==3.9
+ + markdown-it-py==4.0.0
+ + markupsafe==3.0.3
+ + matplotlib-inline==0.2.1
+ + mcp==1.16.0
+ + mdurl==0.1.2
+ + mistune==3.2.0
+ + msgspec==0.19.0
+ + narwhals==2.7.0
+ + nbclient==0.10.4
+ + nbconvert==7.16.6
+ + nbformat==5.10.4
+ + nest-asyncio==1.6.0
+ + notebook-shim==0.2.4
+ + numpy==2.3.3
+ + overrides==7.7.0
+ + packaging==25.0
+ + pandas==2.3.3
+ + pandocfilters==1.5.1
+ + parso==0.8.5
+ + pexpect==4.9.0
+ + platformdirs==4.4.0
+ + pluggy==1.6.0
+ + polars==1.36.1
+ + polars-runtime-32==1.36.1
+ + prometheus-client==0.23.1
+ + prompt-toolkit==3.0.52
+ + psutil==7.1.0
+ + ptyprocess==0.7.0
+ + pure-eval==0.2.3
+ + pycparser==2.23
+ + pydantic==2.12.0
+ + pydantic-core==2.41.1
+ + pydantic-settings==2.11.0
+ + pygls==2.0.0
+ + pygments==2.19.2
+ + pymdown-extensions==10.16.1
+ + pytest==8.4.2
+ + python-dateutil==2.9.0.post0
+ + python-dotenv==1.1.1
+ + python-json-logger==4.0.0
+ + python-multipart==0.0.20
+ + pytz==2025.2
+ + pyyaml==6.0.3
+ + pyzmq==27.1.0
+ + referencing==0.36.2
+ + requests==2.32.5
+ + rfc3339-validator==0.1.4
+ + rfc3986-validator==0.1.1
+ + rfc3987-syntax==1.1.0
+ + rich==14.1.0
+ + rpds-py==0.27.1
+ + ruff==0.14.0
+ + send2trash==2.0.0
+ + setuptools==80.9.0
+ + shellingham==1.5.4
+ + six==1.17.0
+ + sniffio==1.3.1
+ + soupsieve==2.8.1
+ + sqlglot==27.12.0
+ + sse-starlette==3.0.2
+ + stack-data==0.6.3
+ + starlette==0.48.0
+ + terminado==0.18.1
+ + tinycss2==1.4.0
+ + tomlkit==0.13.3
+ + tornado==6.5.4
+ + traitlets==5.14.3
+ + typer==0.19.2
+ + typing-extensions==4.15.0
+ + typing-inspection==0.4.2
+ + tzdata==2025.2
+ + uri-template==1.3.0
+ + urllib3==2.5.0
+ + uvicorn==0.35.0
+ + wcwidth==0.2.14
+ + webcolors==25.10.0
+ + webencodings==0.5.1
+ + websocket-client==1.9.0
+ + websockets==15.0.1
+Building source distribution...
+Building wheel from source distribution...
+Successfully built dist/iflow_mcp_sidequery_sidemantic-0.5.11.tar.gz
+Successfully built dist/iflow_mcp_sidequery_sidemantic-0.5.11-py3-none-any.whl
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/
+Processing ./data/5692/dist/iflow_mcp_sidequery_sidemantic-0.5.11-py3-none-any.whl
+Installing collected packages: iflow-mcp-sidequery-sidemantic
+Successfully installed iflow-mcp-sidequery-sidemantic-0.5.11
+2026-02-09 11:48:22 - INFO - 🚀 启动FastMCP服务器: /app/auto-mcp-upload/.venv/bin/python iflow-mcp_sidequery-sidemantic mcp-serve --demo (工作目录: /app/auto-mcp-upload/data/5692)
+2026-02-09 11:48:23 - ERROR - ❌ 服务器启动失败: /app/auto-mcp-upload/.venv/bin/python: can't open file '/app/auto-mcp-upload/data/5692/iflow-mcp_sidequery-sidemantic mcp-serve --demo': [Errno 2] No such file or directory
+
+2026-02-09 11:48:23 - ERROR - ❌ 清理资源时发生错误: 
+
+🔄 开始FastMCP测试...
+
+❌ FastMCP测试失败！请检查服务器配置和构建
+2026-02-09 11:48:25,914 - INFO - 🚀 启动MCP服务器: /app/auto-mcp-upload/.venv/bin/python -m iflow-mcp_sidequery-sidemantic mcp-serve --demo
+2026-02-09 11:48:27,918 - ERROR - ❌ 服务器启动失败: /app/auto-mcp-upload/.venv/bin/python: No module named iflow-mcp_sidequery-sidemantic
+
+2026-02-09 11:48:27,918 - ERROR - ❌ 清理资源时发生错误: 
+
+🔄 开始测试...
+
+❌ 测试失败！请检查服务器配置和构建
+2026-02-09 11:49:00,852 - INFO - 🚀 启动MCP服务器: /app/auto-mcp-upload/.venv/bin/iflow-mcp_sidequery-sidemantic mcp-serve --demo
+2026-02-09 11:49:02,854 - INFO - ✅ MCP服务器启动成功
+2026-02-09 11:49:02,854 - INFO - 📤 发送请求: initialize
+2026-02-09 11:49:03,692 - INFO - 📥 收到响应: 1
+2026-02-09 11:49:03,692 - INFO - ✅ 初始化成功
+2026-02-09 11:49:03,692 - INFO - 📤 发送请求: tools/list
+2026-02-09 11:49:03,698 - INFO - 📥 收到响应: 2
+2026-02-09 11:49:03,698 - INFO - 🛠️  成功获取到 4 个工具:
+2026-02-09 11:49:03,698 - INFO -    1. list_models
+2026-02-09 11:49:03,698 - INFO -       描述: List all available models in the semantic layer.
+
+    Models are the core building blocks of the semantic layer. Each model represents
+    a business entity (e.g., orders, customers, products) and contains:
+    - Dimensions: attributes you can group by or filter on
+    - Metrics: measures you can aggregate (sum, count, average, etc.)
+    - Relationships: connections to other models for automatic joins
+
+    Use this to discover what data is available before constructing queries.
+
+    Returns:
+        List of models with basic information including name, table, dimensions,
+        metrics, and relationship count.
+    
+2026-02-09 11:49:03,698 - INFO -       参数: []
+2026-02-09 11:49:03,698 - INFO - 
+2026-02-09 11:49:03,698 - INFO -    2. get_models
+2026-02-09 11:49:03,698 - INFO -       描述: Get detailed information about one or more models.
+
+    Returns comprehensive details about models including:
+    - All dimensions with their types, SQL definitions, and descriptions
+    - All metrics with their aggregation types, SQL formulas, filters, and descriptions
+    - All relationships showing how models connect for joins
+    - Source metadata (original format and file)
+
+    Dimension types:
+    - categorical: text/enum values for grouping (e.g., status, region)
+    - time: timestamps supporting granularity rollups (e.g., created_at)
+    - numeric: numbers that can be used in calculations
+    - boolean: true/false flags
+
+    Metric aggregations:
+    - sum, avg, min, max: numeric aggregations
+    - count, count_distinct: counting aggregations
+    - median: statistical median
+
+    Special metric types:
+    - ratio: division of two metrics
+    - derived: formula combining other metrics
+    - cumulative: running totals or rolling windows
+    - time_comparison: period-over-period calculations (YoY, MoM, etc.)
+    - conversion: funnel conversion rates
+
+    Args:
+        model_names: List of model names to retrieve details for
+
+    Returns:
+        Detailed information for each requested model including all dimensions,
+        metrics, relationships, and source metadata.
+    
+2026-02-09 11:49:03,698 - INFO -       参数: ['model_names']
+2026-02-09 11:49:03,698 - INFO - 
+2026-02-09 11:49:03,698 - INFO -    3. run_query
+2026-02-09 11:49:03,698 - INFO -       描述: Run a query against the semantic layer.
+
+    Sidemantic automatically generates SQL from semantic references and handles joins between models.
+
+    Field References:
+    - Use model.field_name format (e.g., "orders.customer_name", "orders.total_revenue")
+    - Dimensions and metrics are namespaced by their model
+
+    Time Dimensions:
+    - Time dimensions support granularity suffixes using double underscore
+    - Available granularities: __year, __quarter, __month, __week, __day, __hour
+    - Example: "orders.created_at__month" groups by month
+    - Use the base dimension name without suffix for raw timestamp
+
+    Automatic Joins:
+    - Reference fields from multiple models to trigger automatic joins
+    - Joins are inferred from model relationships
+    - Example: ["orders.revenue", "customers.region"] automatically joins orders to customers
+
+    Filters:
+    - Use model.field_name in WHERE conditions
+    - Standard SQL operators: =, !=, <, >, <=, >=, IN, LIKE, BETWEEN
+    - Combine with AND/OR
+    - Example: "orders.status = 'completed' AND orders.amount > 100"
+
+    Args:
+        dimensions: List of dimension references (e.g., ["orders.customer_name", "orders.created_at__month"])
+        metrics: List of metric references (e.g., ["orders.total_revenue", "orders.order_count"])
+        where: Optional WHERE clause using model.field_name syntax
+        order_by: List of fields to order by with optional "asc" or "desc" (e.g., ["orders.total_revenue desc"])
+        limit: Optional row limit
+
+    Returns:
+        Query result containing generated SQL, result rows, and row count.
+
+    Examples:
+        Simple aggregation:
+        - dimensions: ["orders.status"]
+        - metrics: ["orders.total_revenue"]
+
+        Time series with granularity:
+        - dimensions: ["orders.created_at__month"]
+        - metrics: ["orders.total_revenue", "orders.order_count"]
+
+        Cross-model query (automatic join):
+        - dimensions: ["customers.region", "products.category"]
+        - metrics: ["orders.total_revenue"]
+
+        With filters and sorting:
+        - dimensions: ["orders.status"]
+        - metrics: ["orders.total_revenue"]
+        - where: "orders.created_at >= '2024-01-01'"
+        - order_by: ["orders.total_revenue desc"]
+        - limit: 10
+    
+2026-02-09 11:49:03,698 - INFO -       参数: ['dimensions', 'metrics', 'where', 'order_by', 'limit']
+2026-02-09 11:49:03,698 - INFO - 
+2026-02-09 11:49:03,698 - INFO -    4. create_chart
+2026-02-09 11:49:03,698 - INFO -       描述: Generate a beautiful chart from a semantic layer query.
+
+    This tool combines query execution with intelligent chart generation, producing
+    professional, publication-quality visualizations with carefully designed aesthetic defaults.
+
+    Chart Type Selection (when chart_type="auto"):
+    - Time dimension + metrics → Line chart (multiple metrics) or Area chart (single metric)
+    - Categorical dimension + metrics → Bar chart
+    - Two numeric dimensions → Scatter plot
+    - Multiple metrics over time → Multi-line chart
+
+    Visual Design:
+    - Modern, accessible color palette (not rainbow defaults)
+    - Clean typography with Inter font family
+    - Minimal gridlines and chartjunk
+    - Responsive tooltips showing all relevant data
+    - Smart axis formatting (currency, percentages, thousands separators)
+    - Professional spacing and proportions
+
+    Query Semantics (same as run_query):
+    - Use model.field_name format for all references
+    - Time dimensions support granularity: dimension__month, dimension__year, etc.
+    - Automatic joins when referencing multiple models
+    - Standard SQL operators in WHERE clause
+
+    Args:
+        dimensions: List of dimension references (e.g., ["orders.created_at__month", "customers.region"])
+        metrics: List of metric references (e.g., ["orders.total_revenue", "orders.order_count"])
+        where: Optional WHERE clause filter using model.field_name syntax
+        order_by: List of fields to order by with optional "asc" or "desc"
+        limit: Optional row limit
+        chart_type: Chart type ("auto" for smart selection, or "bar", "line", "area", "scatter", "point")
+        title: Chart title (auto-generated if not provided)
+        width: Chart width in pixels (default: 600)
+        height: Chart height in pixels (default: 400)
+
+    Returns:
+        Chart result containing:
+        - sql: Generated SQL query
+        - vega_spec: Vega-Lite JSON specification (can be rendered client-side)
+        - png_base64: Base64-encoded PNG image (ready for display)
+        - row_count: Number of data points in the chart
+
+    Examples:
+        Revenue trend over time:
+        - dimensions: ["orders.created_at__month"]
+        - metrics: ["orders.total_revenue"]
+        - title: "Monthly Revenue Trend"
+
+        Top products by revenue:
+        - dimensions: ["products.name"]
+        - metrics: ["orders.total_revenue"]
+        - order_by: ["orders.total_revenue desc"]
+        - limit: 10
+        - chart_type: "bar"
+
+        Revenue by region and status:
+        - dimensions: ["customers.region"]
+        - metrics: ["orders.total_revenue"]
+        - where: "orders.status = 'completed'"
+        - chart_type: "bar"
+
+        Multiple metrics over time:
+        - dimensions: ["orders.created_at__month"]
+        - metrics: ["orders.total_revenue", "orders.order_count"]
+        - chart_type: "line"
+    
+2026-02-09 11:49:03,698 - INFO -       参数: ['dimensions', 'metrics', 'where', 'order_by', 'limit', 'chart_type', 'title', 'width', 'height']
+2026-02-09 11:49:03,698 - INFO - 
+2026-02-09 11:49:03,699 - INFO - 🎉 所有测试通过！
+2026-02-09 11:49:03,712 - INFO - 🧹 服务器进程已清理
+
+🔄 开始测试...
+
+✅ 测试成功！MCP服务器可以正常调用list_tools
+[2026-02-09T11:49:06+00:00] [SUCCESS] 本地测试成功，检测到4个工具
